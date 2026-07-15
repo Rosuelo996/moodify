@@ -39,7 +39,7 @@ Start the backend:
 
 ```bash
 cd backend
-npm start
+npm run dev
 ```
 
 Start the frontend:
